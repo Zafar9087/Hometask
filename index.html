@@ -1,0 +1,230 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Web Profile</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: "Segoe UI", Tahoma, sans-serif;
+            background-color: #dcdcdc;
+            color: #111;
+        }
+
+        .z {
+            background: #234a92;
+            padding: 20px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .y {
+            border: 2px solid rgba(255, 255, 255, 0.7);
+            color: #ffffff;
+            font-family: Georgia, "Times New Roman", serif;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 20px;
+            font-weight: 700;
+            padding: 12px 18px;
+            line-height: 1;
+        }
+
+        .b {
+            max-width: 930px;
+            margin: 36px auto 40px;
+            padding: 0 22px;
+        }
+
+        .gg1 {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
+                url("https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1400&q=80");
+            background-size: cover;
+            background-position: center;
+            border-radius: 14px;
+            min-height: 150px;
+            padding: 28px 26px;
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 16px;
+        }
+
+        .gg2 {
+            font-size: 34px;
+            font-weight: 700;
+        }
+
+        .gg3 {
+            max-width: 730px;
+            font-size: 17px;
+            line-height: 1.35;
+        }
+
+        .gg4 {
+            width: 168px;
+            height: 46px;
+            border: none;
+            border-radius: 10px;
+            font-size: 18px;
+            font-weight: 600;
+            color: #1e3356;
+            background-color: #eef3ff;
+            cursor: pointer;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+        }
+
+        .gg4:hover {
+            background-color: #1e3356;
+            color: #fff;
+            transition: all 0.3s ease-in-out;
+        }
+
+        .gg5 {
+            margin-top: 34px;
+            margin-bottom: 16px;
+            font-size: 38px;
+            font-weight: 700;
+        }
+
+        .a1 {
+            background-color: #efefef;
+            min-height: 46px;
+            display: flex;
+            align-items: center;
+            margin-bottom: 12px;
+            border-left: 4px solid #1c9d41;
+            padding-left: 14px;
+            font-size: 31px;
+            transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+        }
+
+        .a1:hover {
+            transform: translateX(24px);
+            background-color: #d62828;
+            color: #fff;
+        }
+
+        .a2 {
+            border-left-color: #216bc7;
+        }
+
+        .a3 {
+            border-left-color: #1f4e98;
+        }
+
+        .a4 {
+            border-left-color: #d91515;
+        }
+
+        .a2:hover {
+            background-color: #1d4ed8;
+            color: #fff;
+        }
+
+        .a3:hover {
+            background-color: #15803d;
+            color: #fff;
+        }
+
+        .a4:hover {
+            background-color: #ea580c;
+            color: #fff;
+        }
+
+        @media (max-width: 768px) {
+            .y {
+                font-size: 16px;
+                padding: 10px 20px;
+            }
+
+            .gg2 {
+                font-size: 24px;
+            }
+
+            .gg3 {
+                font-size: 15px;
+            }
+
+            .gg4 {
+                width: 164px;
+                height: 44px;
+                font-size: 16px;
+            }
+
+            .gg5 {
+                font-size: 28px;
+            }
+
+            .a1 {
+                font-size: 22px;
+                min-height: 44px;
+            }
+        }
+        .s {
+            text-align: center;
+            font-size: 38px;
+            font-weight: 700;
+        }
+        .div1 {
+            width: 300px;
+            height: 250px;
+            background-color: #fff;
+            border: 2px solid blue;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .bbb {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+        .div1:hover {
+            border: 2px solid red;
+            cursor: pointer;
+            transform: scale(1.1);
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+            transition: cubic-bezier(0.075, 0.82, 0.165, 1) 0.3s;
+        }
+    </style>
+</head>
+<body>
+    <header class="z">
+        <div class="y">MY WEB PROFILE</div>
+    </header>
+
+    <main class="b">
+        <section class="gg1">
+            <h2 class="gg2">Обо мне</h2>
+            <p class="gg3">Я начинающий веб-разработчик. Изучаю HTML и CSS, создаю современные и адаптивные сайты.</p>
+            <button id="contactBtn" class="gg4" type="button">Связаться со мной</button>
+        </section>
+
+        <h3 class="gg5">Мои навыки</h3>
+        <div class="a1">HTML</div>
+        <div class="a1 a2">CSS</div>
+        <div class="a1 a3">JavaScript</div>
+        <div class="a1 a4">SQL</div>
+    </main>
+    <h1 class="s">Мою Портфолио</h1> <br>
+<div class="bbb">
+        <div class="div1">Проэкт 1</div>
+    <div class="div1">Проэкт 2</div>
+    <div class="div1">Проэкт 3</div>
+</div>
+</body>
+</html>
